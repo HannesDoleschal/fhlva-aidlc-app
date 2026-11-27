@@ -46,12 +46,18 @@ spec:
     auth-service:
       image:
         tag: latest
+      env:
+        FEATURE_STRONG_PASSWORD_HASH: "true"
     beer-tracking-service:
       image:
         tag: latest
+      env:
+        FEATURE_ENTRY_DAY_TOTALS: "true"
     health-notification-service:
       image:
         tag: latest
+      env:
+        FEATURE_LIVE_WARNINGS: "true"
     statistics-service:
       image:
         tag: v4
